@@ -2,87 +2,90 @@
 
 This project is a simple 3D game developed using Unity.
 
-The player controls a ball and collects all pickup objects while avoiding an enemy.
+The player controls a ball, collects pickup objects, and avoids an enemy that chases the player.
 
 ---
 
 ## 🚀 Features
 
 - 🎯 Player movement with physics (Rigidbody)
-- 💎 Collectible system (Pickups)
-- 🤖 Enemy AI (NavMesh Agent - chases player)
-- 🧱 Static & Dynamic Obstacles
-- 📊 Score system (UI with TextMeshPro)
-- 🏁 Win condition (collect all pickups)
-- 💀 Lose condition (enemy catches player)
-- 🔄 Restart system (Press **R** to restart)
-- 📢 Dynamic UI messages (Win / Lose)
+- 💎 Collectible pickup system
+- 🤖 Enemy AI using NavMesh Agent
+- 🧱 Static and dynamic obstacles
+- 📊 Score system with UI (TextMeshPro)
+- 🏁 Win condition when all pickups are collected
+- 💀 Lose condition when the enemy catches the player
+- ⏱️ Countdown timer system
+- ⚡ Enemy speed increases as pickups are collected
 
 ---
 
 ## 🕹️ Controls
 
 | Action | Key |
-|------|-----|
-| Move | WASD / Arrow Keys |
-| Restart | R |
+|--------|-----|
+| Move   | WASD / Arrow Keys |
 
 ---
 
-## 🧠 What I Added (Extra Features)
+## 🧠 What I Added
 
-- Restart system using SceneManager
-- Improved UI messages:
-  - "You Win! Press R to Restart"
-  - "You Lose! Press R to Restart"
-- Enemy stops chasing when player wins
-- Better game loop (start → play → end → restart)
+Beyond the base tutorial, I added the following features:
+
+### 1. Timer System
+- A countdown timer was added to the game.
+- If the timer reaches zero, the player loses.
+- The timer is displayed on the screen during gameplay.
+
+### 2. Enemy Speed Increase
+- The enemy becomes faster each time the player collects a pickup.
+- This makes the game progressively more difficult and adds tension.
 
 ---
 
 ## ⏱️ Development Time
 
-Approximately **X hours**
-
-(Replace X with your real time, e.g., 8-10 hours)
+Approximately **8–10 hours** were spent completing the project, adding extra features, and debugging.
 
 ---
 
-## 💬 Feedback
+## 💬 What I Learned
 
-This assignment was very useful for understanding:
+This assignment helped me better understand:
 
 - Unity physics system
-- Collision & trigger logic
-- UI systems (TextMeshPro)
-- AI navigation (NavMesh)
-- Game loop design
+- Rigidbody, Colliders, and Triggers
+- NavMesh and AI pathfinding
+- UI design with TextMeshPro
+- Win / lose game logic
+- How different Unity systems work together in one playable project
 
 ---
 
 ## 📂 Project Structure
 
-- `Assets/` → Game assets, scripts, scenes
-- `Packages/` → Unity packages
-- `ProjectSettings/` → Project configuration
+- `Assets/` → Scenes, scripts, materials, prefabs, UI assets
+- `Packages/` → Unity package dependencies
+- `ProjectSettings/` → Project configuration settings
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Unity (URP)
+- Unity
 - C#
 - NavMesh AI
 - TextMeshPro
+- URP
 
 ---
 
 ## 📌 Notes
 
-Library, Logs, and other unnecessary files are ignored using `.gitignore`.
+Unnecessary Unity-generated folders such as `Library`, `Logs`, and `Builds` were excluded using `.gitignore`.
 
 ---
 
 ## 👤 Author
 
-- GitHub: https://github.com/merttozkann
+- GitHub: [merttozkann](https://github.com/merttozkann)
